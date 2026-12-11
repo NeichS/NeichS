@@ -13,11 +13,7 @@
 <!--START_SECTION:waka-->
 
 ```True
-Other        1 hr 1 min            ████████▓░░░░░░░░░░░░░░░░   34.68 %
-Markdown     54 mins               ███████▓░░░░░░░░░░░░░░░░░   30.46 %
-SQL          28 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.78 %
-tmux         18 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.29 %
-Bash         14 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
